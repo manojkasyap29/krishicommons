@@ -1,0 +1,82 @@
+server:
+  port: 8080
+  compression:
+    enabled: true
+    mime-types: application/json,text/html,text/css,application/javascript
+  tomcat:
+    threads:
+      max: 200
+    accept-count: 100
+
+spring:
+  application:
+    name: krishi-commons
+  profiles:
+    active: local
+
+  datasource:
+    url: jdbc:h2:mem:krishi;DB_CLOSE_DELAY=-1;MODE=PostgreSQL
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: ""
+    hikari:
+      maximum-pool-size: 15
+      minimum-idle: 3
+      connection-timeout: 3000
+      pool-name: krishi-pool
+
+  # H2 is the throwaway demo/test database: Hibernate creates it, the seeder fills it, and
+  # it dies with the process. Flyway owns the schema on Postgres only — running the
+  # Postgres migrations against H2 would just be a second source of truth to keep in step.
+  flyway:
+    enabled: false
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: false
+
+  h2:
+    console:
+      enabled: true
+      path: /h2
+
+  servlet:
+    multipart:
+      max-file-size: 25MB
+      max-request-size: 30MB
+
+krishi:
+  media:
+    dir: ./data/media
+    image-max-width: 1600
+    thumb-width: 480
+    jpeg-quality: 0.82
+  auth:
+    # Never commit a real secret. Set KRISHI_AUTH_SECRET in the environment; the fallback
+    # below is a marker value that StartupSecurityCheck refuses to boot with once
+    # dummy-mode is off, so a real deployment cannot accidentally run on it.
+    secret: ${KRISHI_AUTH_SECRET:dev-only-insecure-secret-change-me}
+    token-ttl-minutes: ${KRISHI_TOKEN_TTL_MINUTES:720}
+    dummy-mode: ${KRISHI_DUMMY_AUTH:true}
+    # With dummy auth on, the demo personas need to sign back in as themselves, so a
+    # claimed role is honoured at sign-up. A real deployment sets this false: a moderator
+    # role is then granted out of band, never self-assigned at the login screen.
+    allow-role-self-assignment: ${KRISHI_ALLOW_ROLE_SELF_ASSIGNMENT:true}
+  ratelimit:
+    enabled: true
+  ai:
+    # The Python answering service. Not reachable from the browser: the Spring API
+    # proxies it, so there is one origin, one auth story, and the AI service never
+    # needs to be exposed.
+    base-url: ${KRISHI_AI_BASE_URL:http://localhost:8100}
+    enabled: ${KRISHI_AI_ENABLED:true}
+
+logging:
+  level:
+    root: INFO
+    com.krishicommons: INFO
+    org.hibernate.SQL: WARN

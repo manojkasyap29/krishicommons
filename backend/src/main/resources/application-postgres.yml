@@ -1,0 +1,25 @@
+spring:
+  datasource:
+    url: ${KRISHI_DB_URL:jdbc:postgresql://localhost:5433/krishi}
+    driver-class-name: org.postgresql.Driver
+    username: ${KRISHI_DB_USER:krishi}
+    password: ${KRISHI_DB_PASSWORD:krishi_dev_password}
+    hikari:
+      maximum-pool-size: 15
+      minimum-idle: 3
+      connection-timeout: 3000
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+    # The schema is only ever changed by a numbered migration. If the entities and the
+    # migrated schema ever disagree, validate fails at boot instead of Hibernate quietly
+    # altering a production table.
+    baseline-on-migrate: false
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+  h2:
+    console:
+      enabled: false

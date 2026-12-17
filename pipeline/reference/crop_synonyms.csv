@@ -1,0 +1,109 @@
+crop_id,synonym,language,kind
+rice,Paddy,en,trade_name
+rice,Dhan,hi,local_name
+rice,Nellu,ml,local_name
+rice,Bhat,mr,local_name
+rice,Batta,kn,local_name
+rice,Nel,ta,local_name
+rice,Vari,te,local_name
+rice,Pokkali,ml,local_name
+finger_millet,Ragi,kn,local_name
+finger_millet,Ragi,en,trade_name
+finger_millet,Mandua,hi,local_name
+finger_millet,Nachni,mr,local_name
+finger_millet,Kezhvaragu,ta,local_name
+finger_millet,Koovarugu,ml,local_name
+pearl_millet,Bajra,hi,local_name
+pearl_millet,Sajje,kn,local_name
+pearl_millet,Kambu,ta,local_name
+sorghum,Jowar,hi,local_name
+sorghum,Jola,kn,local_name
+sorghum,Cholam,ta,local_name
+field_bean,Avare,kn,local_name
+field_bean,Avarai,ta,local_name
+field_bean,Lablab,en,trade_name
+field_bean,Sem,hi,local_name
+field_bean,Dolichos bean,en,trade_name
+field_bean,Amara,ml,local_name
+groundnut,Peanut,en,trade_name
+groundnut,Mungphali,hi,local_name
+groundnut,Kadalekai,kn,local_name
+groundnut,Nilakadala,ml,local_name
+chickpea,Bengal gram,en,trade_name
+chickpea,Chana,hi,local_name
+chickpea,Kadale,kn,local_name
+pigeonpea,Red gram,en,trade_name
+pigeonpea,Tur,hi,local_name
+pigeonpea,Arhar,hi,local_name
+pigeonpea,Togari,kn,local_name
+tomato,Tomoto,en,misspelling
+tomato,Tomato,kn,local_name
+tomato,Thakkali,ml,local_name
+tomato,Thakkali,ta,local_name
+brinjal,Eggplant,en,trade_name
+brinjal,Baingan,hi,local_name
+brinjal,Badane,kn,local_name
+brinjal,Vazhuthananga,ml,local_name
+chilli,Mirchi,hi,local_name
+chilli,Menasinakai,kn,local_name
+chilli,Mulaku,ml,local_name
+okra,Lady finger,en,trade_name
+okra,Bhindi,hi,local_name
+okra,Bende,kn,local_name
+okra,Vendakka,ml,local_name
+onion,Pyaz,hi,local_name
+onion,Eerulli,kn,local_name
+banana,Plantain,en,trade_name
+banana,Kela,hi,local_name
+banana,Bale,kn,local_name
+banana,Vazha,ml,local_name
+banana,Nendran,ml,local_name
+coconut,Nariyal,hi,local_name
+coconut,Thengu,ml,local_name
+coconut,Tengu,kn,local_name
+coconut,Thennai,ta,local_name
+arecanut,Betel nut,en,trade_name
+arecanut,Supari,hi,local_name
+arecanut,Adike,kn,local_name
+arecanut,Adakka,ml,local_name
+black_pepper,Kali mirch,hi,local_name
+black_pepper,Kurumulaku,ml,local_name
+black_pepper,Menasu,kn,local_name
+cardamom,Elaichi,hi,local_name
+cardamom,Elakka,ml,local_name
+cotton,Kapas,hi,local_name
+cotton,Hatti,kn,local_name
+sugarcane,Ganna,hi,local_name
+sugarcane,Kabbu,kn,local_name
+sugarcane,Karumbu,ta,local_name
+mango,Aam,hi,local_name
+mango,Mavu,kn,local_name
+mango,Maanga,ml,local_name
+maize,Makka,hi,local_name
+maize,Musukina jola,kn,local_name
+maize,Corn,en,trade_name
+cattle,Cow,en,trade_name
+cattle,Dairy cattle,en,trade_name
+cattle,Hasu,kn,local_name
+cattle,Pashu,hi,local_name
+buffalo,Bhains,hi,local_name
+buffalo,Emme,kn,local_name
+shrimp,Prawn,en,trade_name
+shrimp,Chemmeen,ml,local_name
+shrimp,Tiger prawn,en,trade_name
+carp,Rohu,en,trade_name
+carp,Catla,en,trade_name
+marigold,Chendu hoovu,kn,local_name
+marigold,Genda,hi,local_name
+coriander,Kothambari,kn,local_name
+coriander,Dhania,hi,local_name
+coriander,Malli,ta,local_name
+spinach,Palak,hi,local_name
+spinach,Basale,kn,local_name
+amaranth,Harive,kn,local_name
+amaranth,Cheera,ml,local_name
+curry_leaf,Karibevu,kn,local_name
+curry_leaf,Kadipatta,hi,local_name
+inland_fish,Inland fish,en,trade_name
+inland_fish,Freshwater fish,en,trade_name
+inland_fish,Pond fish,en,trade_name

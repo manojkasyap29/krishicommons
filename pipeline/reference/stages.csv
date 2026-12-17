@@ -1,0 +1,8 @@
+stage_id,name,sort_order
+pre_sowing,Land preparation and pre-sowing,10
+sowing,Sowing or transplanting,20
+vegetative,Vegetative growth,30
+flowering,Flowering,40
+fruiting,Fruit or grain development,50
+maturity,Maturity and harvest,60
+post_harvest,Post-harvest,70

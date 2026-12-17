@@ -1,0 +1,7 @@
+season,name,month_from,month_to
+kharif,Kharif (south-west monsoon),6,10
+rabi,Rabi (post-monsoon winter),10,3
+zaid,Zaid (summer),3,6
+perennial,Perennial,1,12
+year_round,Year round,1,12
+other,Other or unspecified,1,12

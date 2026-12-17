@@ -1,0 +1,41 @@
+crop_id,canonical_name,scientific_name,category
+rice,Rice,Oryza sativa,field_crop
+wheat,Wheat,Triticum aestivum,field_crop
+finger_millet,Finger millet,Eleusine coracana,field_crop
+pearl_millet,Pearl millet,Pennisetum glaucum,field_crop
+maize,Maize,Zea mays,field_crop
+sorghum,Sorghum,Sorghum bicolor,field_crop
+groundnut,Groundnut,Arachis hypogaea,field_crop
+soybean,Soybean,Glycine max,field_crop
+cotton,Cotton,Gossypium hirsutum,field_crop
+sugarcane,Sugarcane,Saccharum officinarum,field_crop
+chickpea,Chickpea,Cicer arietinum,field_crop
+pigeonpea,Pigeonpea,Cajanus cajan,field_crop
+field_bean,Field bean,Lablab purpureus,field_crop
+tomato,Tomato,Solanum lycopersicum,horticulture
+brinjal,Brinjal,Solanum melongena,horticulture
+chilli,Chilli,Capsicum annuum,horticulture
+onion,Onion,Allium cepa,horticulture
+potato,Potato,Solanum tuberosum,horticulture
+okra,Okra,Abelmoschus esculentus,horticulture
+banana,Banana,Musa acuminata,horticulture
+mango,Mango,Mangifera indica,horticulture
+coconut,Coconut,Cocos nucifera,plantation
+arecanut,Arecanut,Areca catechu,plantation
+black_pepper,Black pepper,Piper nigrum,plantation
+cardamom,Cardamom,Elettaria cardamomum,plantation
+coffee,Coffee,Coffea arabica,plantation
+rubber,Rubber,Hevea brasiliensis,plantation
+cattle,Cattle,Bos indicus,livestock
+buffalo,Buffalo,Bubalus bubalis,livestock
+goat,Goat,Capra hircus,livestock
+poultry,Poultry,Gallus gallus domesticus,livestock
+shrimp,Shrimp,Penaeus monodon,fishery
+carp,Indian major carp,Labeo rohita,fishery
+marigold,Marigold,Tagetes erecta,horticulture
+coriander,Coriander,Coriandrum sativum,horticulture
+spinach,Spinach,Spinacia oleracea,horticulture
+amaranth,Amaranth,Amaranthus species,horticulture
+curry_leaf,Curry leaf,Murraya koenigii,horticulture
+inland_fish,Inland freshwater fish,,fishery
+tilapia,Tilapia,Oreochromis niloticus,fishery

@@ -1,0 +1,16 @@
+zone_id,name,description,rainfall_mm_low,rainfall_mm_high
+ACZ01,Western Himalayan Region,"Jammu & Kashmir, Himachal Pradesh, Uttarakhand hills. Temperate; apple, saffron, off-season vegetables.",800,1600
+ACZ02,Eastern Himalayan Region,"Sikkim, Darjeeling hills, Arunachal, Assam hills, Meghalaya, Nagaland, Manipur, Mizoram, Tripura. High rainfall, acidic soils, jhum cultivation.",2000,4000
+ACZ03,Lower Gangetic Plains Region,"West Bengal plains. Rice-dominant, high water table, jute.",1300,2000
+ACZ04,Middle Gangetic Plains Region,"Eastern Uttar Pradesh and Bihar plains. Rice-wheat rotation, flood-prone.",1000,1600
+ACZ05,Upper Gangetic Plains Region,"Central and western Uttar Pradesh. Irrigated rice-wheat, sugarcane.",700,1000
+ACZ06,Trans-Gangetic Plains Region,"Punjab, Haryana, Delhi, Ganganagar. Fully irrigated rice-wheat, declining water table.",400,800
+ACZ07,Eastern Plateau and Hills Region,"Chhattisgarh, Jharkhand, Odisha interior, eastern Maharashtra. Rainfed uplands, red lateritic soils.",1200,1600
+ACZ08,Central Plateau and Hills Region,"Bundelkhand, much of Madhya Pradesh, south-eastern Rajasthan. Black and mixed red soils, soybean and gram.",500,1000
+ACZ09,Western Plateau and Hills Region,"Western Madhya Pradesh and most of Maharashtra. Deep black cotton soils, drought-prone, cotton and soybean.",600,1000
+ACZ10,Southern Plateau and Hills Region,"Interior Karnataka, Telangana, interior Tamil Nadu, Rayalaseema. Semi-arid; millets, groundnut, pulses under rainfed conditions.",500,900
+ACZ11,East Coast Plains and Hills Region,"Coastal Andhra Pradesh, Odisha coast, coastal Tamil Nadu. Deltaic rice, cyclone-exposed.",900,1400
+ACZ12,West Coast Plains and Ghat Region,"Coastal Karnataka, Kerala, Konkan, Goa. Very high rainfall, lateritic soils, coconut, rice, spices, brackish-water aquaculture.",2000,3500
+ACZ13,Gujarat Plains and Hills Region,"Gujarat and parts of Saurashtra and Kutch. Groundnut and cotton, saline coastal belt.",400,900
+ACZ14,Western Dry Region,"Western Rajasthan. Arid; pearl millet, moth bean, livestock-dominant.",200,500
+ACZ15,The Islands Region,"Andaman & Nicobar and Lakshadweep. Humid tropical, coconut and fisheries.",2500,3200

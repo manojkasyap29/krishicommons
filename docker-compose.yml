@@ -1,0 +1,32 @@
+# Local infrastructure for Krishi Commons.
+#
+#   docker compose up -d
+#
+# pgvector/pgvector ships PostgreSQL with the `vector` extension already compiled in, so
+# the knowledge base and its embeddings live in one database. That matters: the retrieval
+# step filters by crop, zone and season (ordinary SQL) and then ranks by embedding
+# similarity (vector SQL) — in a single query, with no second datastore to keep in sync.
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: krishi-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: krishi
+      POSTGRES_USER: krishi
+      POSTGRES_PASSWORD: ${KRISHI_DB_PASSWORD:-krishi_dev_password}
+    ports:
+      # 5433 on the host on purpose: a native PostgreSQL service already owns 5432 on
+      # this machine, and silently connecting to the wrong server is a long debugging
+      # session. The container still listens on 5432 internally.
+      - "5433:5432"
+    volumes:
+      - krishi-pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U krishi -d krishi"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+volumes:
+  krishi-pgdata:

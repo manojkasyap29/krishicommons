@@ -1,0 +1,8 @@
+# Image classification. Separate from the pipeline on purpose: torch is a large
+# dependency and nothing else here needs it, so the pipeline stays installable on a
+# laptop without it.
+torch>=2.2
+torchvision>=0.17
+pillow>=10.2
+scikit-learn>=1.4      # confusion matrix and the per-class report
+matplotlib>=3.8        # figures for the report

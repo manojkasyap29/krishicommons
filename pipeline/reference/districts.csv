@@ -1,0 +1,198 @@
+state,district,zone_id
+Karnataka,Bengaluru Rural,ACZ10
+Karnataka,Bengaluru Urban,ACZ10
+Karnataka,Kolar,ACZ10
+Karnataka,Chikkaballapur,ACZ10
+Karnataka,Tumakuru,ACZ10
+Karnataka,Ramanagara,ACZ10
+Karnataka,Mandya,ACZ10
+Karnataka,Mysuru,ACZ10
+Karnataka,Hassan,ACZ10
+Karnataka,Chitradurga,ACZ10
+Karnataka,Davanagere,ACZ10
+Karnataka,Ballari,ACZ10
+Karnataka,Raichur,ACZ10
+Karnataka,Kalaburagi,ACZ10
+Karnataka,Vijayapura,ACZ09
+Karnataka,Belagavi,ACZ09
+Karnataka,Dharwad,ACZ09
+Karnataka,Haveri,ACZ09
+Karnataka,Shivamogga,ACZ12
+Karnataka,Chikkamagaluru,ACZ12
+Karnataka,Kodagu,ACZ12
+Karnataka,Dakshina Kannada,ACZ12
+Karnataka,Udupi,ACZ12
+Karnataka,Uttara Kannada,ACZ12
+Kerala,Thiruvananthapuram,ACZ12
+Kerala,Kollam,ACZ12
+Kerala,Alappuzha,ACZ12
+Kerala,Pathanamthitta,ACZ12
+Kerala,Kottayam,ACZ12
+Kerala,Idukki,ACZ12
+Kerala,Ernakulam,ACZ12
+Kerala,Thrissur,ACZ12
+Kerala,Palakkad,ACZ12
+Kerala,Malappuram,ACZ12
+Kerala,Kozhikode,ACZ12
+Kerala,Wayanad,ACZ12
+Kerala,Kannur,ACZ12
+Kerala,Kasaragod,ACZ12
+Telangana,Hyderabad,ACZ10
+Telangana,Rangareddy,ACZ10
+Telangana,Medak,ACZ10
+Telangana,Nizamabad,ACZ10
+Telangana,Karimnagar,ACZ10
+Telangana,Warangal,ACZ10
+Telangana,Khammam,ACZ10
+Telangana,Nalgonda,ACZ10
+Telangana,Mahbubnagar,ACZ10
+Telangana,Adilabad,ACZ07
+Maharashtra,Pune,ACZ09
+Maharashtra,Ahmednagar,ACZ09
+Maharashtra,Nashik,ACZ09
+Maharashtra,Solapur,ACZ09
+Maharashtra,Satara,ACZ09
+Maharashtra,Sangli,ACZ09
+Maharashtra,Kolhapur,ACZ09
+Maharashtra,Aurangabad,ACZ09
+Maharashtra,Jalna,ACZ09
+Maharashtra,Beed,ACZ09
+Maharashtra,Latur,ACZ09
+Maharashtra,Nanded,ACZ09
+Maharashtra,Amravati,ACZ07
+Maharashtra,Akola,ACZ07
+Maharashtra,Yavatmal,ACZ07
+Maharashtra,Nagpur,ACZ07
+Maharashtra,Chandrapur,ACZ07
+Maharashtra,Ratnagiri,ACZ12
+Maharashtra,Sindhudurg,ACZ12
+Maharashtra,Raigad,ACZ12
+Maharashtra,Thane,ACZ12
+Maharashtra,Palghar,ACZ12
+Tamil Nadu,Coimbatore,ACZ10
+Tamil Nadu,Erode,ACZ10
+Tamil Nadu,Salem,ACZ10
+Tamil Nadu,Dharmapuri,ACZ10
+Tamil Nadu,Krishnagiri,ACZ10
+Tamil Nadu,Madurai,ACZ10
+Tamil Nadu,Dindigul,ACZ10
+Tamil Nadu,Tiruchirappalli,ACZ11
+Tamil Nadu,Thanjavur,ACZ11
+Tamil Nadu,Nagapattinam,ACZ11
+Tamil Nadu,Cuddalore,ACZ11
+Tamil Nadu,Villupuram,ACZ11
+Tamil Nadu,Kancheepuram,ACZ11
+Tamil Nadu,Chengalpattu,ACZ11
+Tamil Nadu,Tirunelveli,ACZ11
+Andhra Pradesh,Anantapur,ACZ10
+Andhra Pradesh,Kurnool,ACZ10
+Andhra Pradesh,Kadapa,ACZ10
+Andhra Pradesh,Chittoor,ACZ10
+Andhra Pradesh,Guntur,ACZ11
+Andhra Pradesh,Krishna,ACZ11
+Andhra Pradesh,West Godavari,ACZ11
+Andhra Pradesh,East Godavari,ACZ11
+Andhra Pradesh,Visakhapatnam,ACZ11
+Andhra Pradesh,Srikakulam,ACZ11
+Andhra Pradesh,Nellore,ACZ11
+Punjab,Ludhiana,ACZ06
+Punjab,Amritsar,ACZ06
+Punjab,Patiala,ACZ06
+Punjab,Bathinda,ACZ06
+Haryana,Karnal,ACZ06
+Haryana,Hisar,ACZ06
+Haryana,Rohtak,ACZ06
+Rajasthan,Jaisalmer,ACZ14
+Rajasthan,Barmer,ACZ14
+Rajasthan,Bikaner,ACZ14
+Rajasthan,Jodhpur,ACZ14
+Rajasthan,Nagaur,ACZ14
+Rajasthan,Kota,ACZ08
+Rajasthan,Udaipur,ACZ08
+Gujarat,Junagadh,ACZ13
+Gujarat,Rajkot,ACZ13
+Gujarat,Amreli,ACZ13
+Gujarat,Bhavnagar,ACZ13
+Gujarat,Ahmedabad,ACZ13
+Gujarat,Kutch,ACZ13
+Madhya Pradesh,Indore,ACZ09
+Madhya Pradesh,Ujjain,ACZ09
+Madhya Pradesh,Bhopal,ACZ08
+Madhya Pradesh,Sagar,ACZ08
+Madhya Pradesh,Jabalpur,ACZ08
+Uttar Pradesh,Meerut,ACZ06
+Uttar Pradesh,Agra,ACZ05
+Uttar Pradesh,Kanpur Nagar,ACZ05
+Uttar Pradesh,Lucknow,ACZ05
+Uttar Pradesh,Varanasi,ACZ04
+Uttar Pradesh,Gorakhpur,ACZ04
+Bihar,Patna,ACZ04
+Bihar,Muzaffarpur,ACZ04
+Bihar,Bhagalpur,ACZ04
+West Bengal,Nadia,ACZ03
+West Bengal,Bardhaman,ACZ03
+West Bengal,Murshidabad,ACZ03
+West Bengal,Darjeeling,ACZ02
+Odisha,Cuttack,ACZ11
+Odisha,Puri,ACZ11
+Odisha,Sambalpur,ACZ07
+Chhattisgarh,Raipur,ACZ07
+Chhattisgarh,Bilaspur,ACZ07
+Jharkhand,Ranchi,ACZ07
+Assam,Kamrup,ACZ02
+Assam,Jorhat,ACZ02
+Himachal Pradesh,Shimla,ACZ01
+Himachal Pradesh,Kullu,ACZ01
+Uttarakhand,Dehradun,ACZ01
+Goa,North Goa,ACZ12
+Goa,South Goa,ACZ12
+Karnataka,Bangalore,ACZ10
+Karnataka,Bangalore Rural,ACZ10
+Karnataka,Bangalore Urban,ACZ10
+Karnataka,Mysore,ACZ10
+Karnataka,Tumkur,ACZ10
+Karnataka,Bellary,ACZ10
+Karnataka,Gulbarga,ACZ10
+Karnataka,Chikballapur,ACZ10
+Karnataka,Bijapur,ACZ09
+Karnataka,Belgaum,ACZ09
+Karnataka,Hubli,ACZ09
+Karnataka,Shimoga,ACZ12
+Karnataka,Chikmagalur,ACZ12
+Karnataka,Coorg,ACZ12
+Karnataka,Mangalore,ACZ12
+Karnataka,South Kanara,ACZ12
+Karnataka,North Kanara,ACZ12
+Kerala,Trivandrum,ACZ12
+Kerala,Quilon,ACZ12
+Kerala,Alleppey,ACZ12
+Kerala,Cochin,ACZ12
+Kerala,Kochi,ACZ12
+Kerala,Trichur,ACZ12
+Kerala,Palghat,ACZ12
+Kerala,Calicut,ACZ12
+Kerala,Cannanore,ACZ12
+Tamil Nadu,Chennai,ACZ11
+Tamil Nadu,Madras,ACZ11
+Tamil Nadu,Trichy,ACZ11
+Tamil Nadu,Tanjore,ACZ11
+Tamil Nadu,Tinnevelly,ACZ11
+Andhra Pradesh,Cuddapah,ACZ10
+Andhra Pradesh,Vizag,ACZ11
+Andhra Pradesh,Vishakhapatnam,ACZ11
+Maharashtra,Mumbai,ACZ12
+Maharashtra,Mumbai Suburban,ACZ12
+Maharashtra,Bombay,ACZ12
+Maharashtra,Poona,ACZ09
+Maharashtra,Chhatrapati Sambhajinagar,ACZ09
+Maharashtra,Dharashiv,ACZ09
+Maharashtra,Osmanabad,ACZ09
+Telangana,Mahabubnagar,ACZ10
+Telangana,Ranga Reddy,ACZ10
+Gujarat,Kachchh,ACZ13
+Gujarat,Bhuj,ACZ13
+West Bengal,Burdwan,ACZ03
+West Bengal,Purba Bardhaman,ACZ03
+Uttar Pradesh,Kanpur,ACZ05
+Uttar Pradesh,Benares,ACZ04
+Odisha,Khordha,ACZ11

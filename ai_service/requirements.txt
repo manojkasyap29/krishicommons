@@ -1,0 +1,5 @@
+fastapi>=0.110
+uvicorn[standard]>=0.27
+pydantic>=2.6
+# The retrieval, key resolution and generation logic lives in ../pipeline and is
+# imported from there rather than duplicated: one definition of the common key.
